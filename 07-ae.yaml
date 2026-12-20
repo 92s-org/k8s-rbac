@@ -10,4 +10,4 @@ accessConfig:
     - principalARN: arn:aws:iam::160885265516:role/eks-roboshop-junior
       type: STANDARD
       kubernetesGroups:
-        - roboshop-trainee
+        - roboshop-junior
