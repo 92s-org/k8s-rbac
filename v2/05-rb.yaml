@@ -4,8 +4,8 @@ metadata:
   name: trainee1-binding
   namespace: roboshop
 subjects:
-- kind: User
-  name: ramesh
+- kind: Group
+  name: roboshop-trainee
   apiGroup: rbac.authorization.k8s.io
 roleRef:
   kind: Role 
