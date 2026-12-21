@@ -5,7 +5,7 @@ metadata:
   namespace: roboshop
 subjects:
 - kind: User
-  name: trainee1
+  name: ramesh
   apiGroup: rbac.authorization.k8s.io
 roleRef:
   kind: Role 
